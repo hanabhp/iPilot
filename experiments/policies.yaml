@@ -1,0 +1,7 @@
+# Policy registry. The driver loads these classes by dotted path.
+
+ipilot:    "policies.ipilot.IPilotPolicy"
+reactive:  "policies.reactive.ReactivePolicy"
+oracle:    "policies.oracle.OraclePolicy"
+ondevice:  "policies.ondevice.OnDevicePolicy"
+cloudonly: "policies.cloudonly.CloudOnlyPolicy"

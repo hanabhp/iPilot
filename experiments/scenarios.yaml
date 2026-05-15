@@ -1,0 +1,22 @@
+# Scenario configurations consumed by experiments/run_experiment.py.
+
+subway_morning:
+  description: "Morning commute through subway dead zones."
+  trace: "data/traces/shl_subway/morning_commute.csv"
+  workload: "voice"
+  duration_seconds: 7200
+  query_rate_per_hour: 120
+
+writing_tools:
+  description: "Writing Tools quality benchmark on the laptop tier."
+  trace: "data/traces/stationary_desk.csv"
+  workload: "writing"
+  duration_seconds: 7200
+  query_rate_per_hour: 90
+
+quota_pressure:
+  description: "Heavy Claude Pro usage that depletes the rolling quota."
+  trace: "data/traces/stationary_desk.csv"
+  workload: "mixinstruct"
+  duration_seconds: 18000
+  query_rate_per_hour: 250
